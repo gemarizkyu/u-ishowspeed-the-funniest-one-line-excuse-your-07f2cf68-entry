@@ -18,4 +18,4 @@ cat /output/entry.txt
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6)</sub>
